@@ -19,7 +19,8 @@
 | v9 | `workspace/your_files/painting-to-svg-method-v9.md` | 2026-12-19 | 以薑餅手動改過的 v8 為底 |
 | v10（10.0.0） | `workspace/your_files/painting-to-svg-method-v10.md` | 2026-12-19 | 以 v9 為底，寫入工具量測結果，PROUD |
 | 10.0.1 | `workspace/your_files/painting-to-svg-method-v10.0.1.md` | 2026-12-19 | SHAME：移除漏進文件的 metadata |
-| 10.0.2 | `workspace/your_files/painting-to-svg-method-v10.0.2.md` | 2026-12-19 | SHAME：同上，全文掃描補清一處舊漏，目前最新版 |
+| 10.0.2 | `workspace/your_files/painting-to-svg-method-v10.0.2.md` | 2026-12-19 | SHAME：同上，全文掃描補清一處舊漏 |
+| v11 | `workspace/your_files/painting-to-svg-method-v11.md`（repo 同檔名 commit、tag v11） | 2026-12-19 | PROUD：文字精細度依檔位分級、規模改以子路徑數計，目前最新版 |
 
 ## v7（基準版）
 
