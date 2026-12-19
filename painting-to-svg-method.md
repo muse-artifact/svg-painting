@@ -1,4 +1,4 @@
-# 名畫 SVG 重繪方法：從手繪座標到程式筆觸（v10）
+# 名畫 SVG 重繪方法：從手繪座標到程式筆觸（v10.0.1）
 
 給 agent 的作業方法。輸入是作品名稱或使用者提供的圖檔，輸出是一張依檔位畫成的靜態 SVG；使用者要求點陣圖時，再由該 SVG 渲染交付。
 
@@ -102,9 +102,9 @@
 
 ### 2.2 可用功能與邊界
 
-以下邊界是對附錄表列的渲染工具版本實際量測的結果（隔離探針逐項渲染、視覺確認、像素驗算）。換用其他渲染器或版本時，先以同樣方式量測其邊界，再調整寫法，不要憑規格印象假設支援。
+以下邊界適用於附錄表列的渲染工具與版本。換用其他渲染器或版本時，先逐項確認其支援範圍，再調整寫法，不要憑規格印象假設支援。
 
-**可用**（量測確認渲染正確）：
+**可用**：
 
 - 基本圖形與屬性：`path`、`circle`、`ellipse`、`rect`、`polygon`、`polyline`、`g` 群組、`transform` 屬性；`fill`、`stroke`、`stroke-width`、`stroke-dasharray`、`stroke-linecap`、`stroke-linejoin`、`opacity`、`fill-rule`、`shape-rendering`
 - 漸層：線性與放射（含焦點偏移）、`gradientTransform`、`gradientUnits="userSpaceOnUse"`、`stop-opacity`、stroke 漸層
@@ -118,7 +118,7 @@
 - **filter 區域**：預設區域（元素邊界外擴 10%）會把模糊裁出方形切邊。用 filter 時明寫擴大的區域，例如 `x="-50%" y="-50%" width="200%" height="200%"`，範圍依模糊半徑調整。
 - **文字**：`<text>` 與 `<textPath>` 只在指定字型實際存在時渲染；字型缺失時文字靜默消失、工具不報錯。主產出不含 `<text>`，一律轉為 path（第 6 節）；來源 SVG 可以保留 `<text>` 供修改。
 
-**不可用**（量測確認失效，且失效時不報錯）：
+**不可用**（失效時不報錯）：
 
 - CSS `var()`：填色會變成黑色。色碼直接寫在元素上，不要用 CSS 變數管理色票。
 - CSS `transform`：`rotate(30deg)` 解析失敗不旋轉，`transform-origin` 也不照指定。變換一律用 `transform` 屬性（`transform="rotate(30 cx cy)"`）。
@@ -456,9 +456,9 @@ t = (x - x0) / W * 0.75 + (y - y0) / H * 0.35   # 光從左上來時
 
 ## 附錄 A. 工具
 
-第 2.2 節的能力邊界是對下列工具版本量測的結果。
+第 2.2 節的能力邊界適用於下列工具與版本。
 
-### A.1 渲染與文字轉換：resvg / usvg（量測版本 0.51.0）
+### A.1 渲染與文字轉換：resvg / usvg 0.51.0
 
 獨立 CLI 執行檔，無直譯器依賴；官方 release 提供 Linux、macOS、Windows 的 x86_64 與 aarch64 執行檔，下載解壓即可用。
 
