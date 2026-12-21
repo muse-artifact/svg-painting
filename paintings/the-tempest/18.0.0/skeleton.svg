@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 425" width="380" height="425">
+<rect x="0" y="0" width="380" height="425" fill="#e8e4da"/>
+<path id="left-trees-building" d="M0 216 L0 118 L66 118 C52 70 70 12 104 4 C140 12 148 76 122 118 L94 226" fill="none" stroke="#20406c" stroke-width="2"/>
+<path id="right-tree" d="M238 108 C232 40 290 0 344 2 C384 14 386 92 352 122 C338 160 322 190 318 214" fill="none" stroke="#20406c" stroke-width="2"/>
+<path id="city-bridge-horizon" d="M104 182 L288 182" fill="none" stroke="#20406c" stroke-width="2"/>
+<path id="river" d="M128 196 L262 192 C272 220 240 244 188 244 C146 242 122 218 128 196Z" fill="none" stroke="#20406c" stroke-width="2"/>
+<path id="right-tower" d="M242 200 L242 122 L282 116 L282 200" fill="none" stroke="#20406c" stroke-width="2"/>
+<path id="pedestal-columns" d="M100 204 L114 204 L114 246 L160 246 L160 306 L70 306 L70 246 L100 246Z" fill="none" stroke="#20406c" stroke-width="2"/>
+<path id="soldier-envelope" d="M14 202 L8 414 M20 214 C44 208 62 240 62 300 L52 364 L14 364 C2 300 4 244 20 214Z" fill="none" stroke="#20406c" stroke-width="2"/>
+<path id="woman-envelope" d="M282 216 C312 214 336 244 334 282 C352 296 368 306 368 318 C350 338 322 330 326 356 L314 356 C300 330 262 332 226 332 L240 318 C266 306 268 262 282 216Z" fill="none" stroke="#20406c" stroke-width="2"/>
+<path id="rock" d="M96 398 C100 344 150 316 214 316 C278 318 324 344 322 378 C318 402 292 410 240 410 L120 410Z" fill="none" stroke="#20406c" stroke-width="2"/>
+<path id="foreground-dirt" d="M0 404 C110 394 280 400 380 386" fill="none" stroke="#20406c" stroke-width="2"/>
+<path id="soldier-dynamic" d="M33 218 L34 300 L32 362" fill="none" stroke="#a03a2c" stroke-width="1.6" opacity="0.85"/>
+<path id="soldier-head" d="M22 232 a11 14 0 1 0 22 0 a11 14 0 1 0 -22 0" fill="none" stroke="#a03a2c" stroke-width="1.6" opacity="0.85"/>
+<path id="soldier-torso" d="M16 244 L50 244 L52 298 L16 298Z" fill="none" stroke="#a03a2c" stroke-width="1.6" opacity="0.85"/>
+<path id="soldier-arm-staff" d="M16 252 L8 310" fill="none" stroke="#a03a2c" stroke-width="1.6" opacity="0.85"/>
+<path id="soldier-arm-hip" d="M50 252 L60 296" fill="none" stroke="#a03a2c" stroke-width="1.6" opacity="0.85"/>
+<path id="soldier-legs" d="M22 300 L20 358 M44 300 L44 358" fill="none" stroke="#a03a2c" stroke-width="1.6" opacity="0.85"/>
+<path id="woman-dynamic" d="M292 218 C296 252 300 286 306 320" fill="none" stroke="#a03a2c" stroke-width="1.6" opacity="0.85"/>
+<path id="woman-head" d="M282 232 a10 13 0 1 0 20 0 a10 13 0 1 0 -20 0" fill="none" stroke="#a03a2c" stroke-width="1.6" opacity="0.85"/>
+<path id="woman-torso" d="M284 240 L316 244 L318 284 L282 284Z" fill="none" stroke="#a03a2c" stroke-width="1.6" opacity="0.85"/>
+<path id="woman-hips-thigh" d="M272 284 C296 272 326 282 330 302 C320 322 284 322 272 304Z" fill="none" stroke="#a03a2c" stroke-width="1.6" opacity="0.85"/>
+<path id="woman-arm" d="M306 258 C296 274 282 282 270 280" fill="none" stroke="#a03a2c" stroke-width="1.6" opacity="0.85"/>
+<path id="woman-leg-extended" d="M288 308 L238 326" fill="none" stroke="#a03a2c" stroke-width="1.6" opacity="0.85"/>
+<path id="woman-leg-down" d="M306 310 L320 350" fill="none" stroke="#a03a2c" stroke-width="1.6" opacity="0.85"/>
+<path id="baby-mass" d="M273 266 a11 10 0 1 0 22 0 a11 10 0 1 0 -22 0" fill="none" stroke="#a03a2c" stroke-width="1.6" opacity="0.85"/>
+</svg>
