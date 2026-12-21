@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 207" width="380" height="207">
+<rect x="0" y="0" width="380" height="207" fill="#8a7d6d"/>
+<polygon points="0.0,0.0 380.0,0.0 380.0,14.0 0.0,14.0" fill="#a99a86" opacity="1"/>
+<polygon points="0.0,14.0 380.0,14.0 366.0,20.0 14.0,20.0" fill="#7d6f5e" opacity="1"/>
+<polygon points="14.0,20.0 366.0,20.0 272.0,52.0 108.0,52.0" fill="#6b5d4e" opacity="1"/>
+<polygon points="14.0,20.0 108.0,52.0 125.0,147.0 33.0,147.0 33.0,202.0 14.0,202.0" fill="#77685a" opacity="1"/>
+<polygon points="366.0,20.0 272.0,52.0 255.0,147.0 349.0,147.0 349.0,202.0 366.0,202.0" fill="#b3a48f" opacity="1"/>
+<polygon points="108.0,52.0 272.0,52.0 255.0,147.0 125.0,147.0" fill="#4a4038" opacity="1"/>
+<polygon points="20.0,34.0 52.0,44.0 52.0,150.0 20.0,168.0" fill="#4a3428" opacity="1"/>
+<polygon points="66.0,58.0 88.0,64.0 88.0,128.0 66.0,138.0" fill="#54382a" opacity="1"/>
+<polygon points="97.0,72.0 112.0,76.0 112.0,122.0 97.0,128.0" fill="#4e362a" opacity="1"/>
+<polygon points="117.0,80.0 126.0,83.0 126.0,118.0 117.0,121.0" fill="#463026" opacity="1"/>
+<polygon points="360.0,34.0 328.0,44.0 328.0,150.0 360.0,168.0" fill="#513626" opacity="1"/>
+<polygon points="314.0,58.0 292.0,64.0 292.0,128.0 314.0,138.0" fill="#5a3d2a" opacity="1"/>
+<polygon points="283.0,72.0 268.0,76.0 268.0,122.0 283.0,128.0" fill="#52382a" opacity="1"/>
+<polygon points="263.0,80.0 254.0,83.0 254.0,118.0 263.0,121.0" fill="#4a3226" opacity="1"/>
+<polygon points="146.0,92.0 161.0,92.0 161.0,125.0 146.0,125.0" fill="#b9c4c6" opacity="1"/>
+<polygon points="146.0,112.0 152.0,104.0 156.5,110.0 161.0,106.0 161.0,125.0 146.0,125.0" fill="#7d8b8d" opacity="1"/>
+<polygon points="172.0,92.0 208.0,92.0 208.0,125.0 172.0,125.0" fill="#b9c4c6" opacity="1"/>
+<polygon points="172.0,112.0 186.4,104.0 197.2,110.0 208.0,106.0 208.0,125.0 172.0,125.0" fill="#7d8b8d" opacity="1"/>
+<polygon points="219.0,92.0 233.0,92.0 233.0,125.0 219.0,125.0" fill="#b9c4c6" opacity="1"/>
+<polygon points="219.0,112.0 224.6,104.0 228.8,110.0 233.0,106.0 233.0,125.0 219.0,125.0" fill="#7d8b8d" opacity="1"/>
+<polygon points="14.0,171.0 366.0,171.0 366.0,207.0 14.0,207.0" fill="#6e5a45" opacity="1"/>
+<path d="M143 207 L143 176 Q190 158 237 176 L237 207 Z" fill="#a08e76" stroke="none" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<path d="M150 207 L150 180 Q190 166 230 180 L230 207 Z" fill="#97836c" stroke="none" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<polygon points="116.0,140.0 120.0,120.0 132.0,114.0 144.0,122.0 146.0,142.0" fill="#7d8a99" opacity="1"/>
+<polygon points="129.6,120.0 141.6,126.0 143.6,147.0 127.6,147.0" fill="#6b7a5c" opacity="0.85"/>
+<path d="M140.0 124.0 L146.0 128.0 L150.0 130.0" fill="none" stroke="#7d8a99" stroke-width="5.2" stroke-linecap="round" opacity="1"/>
+<ellipse cx="151" cy="130" rx="3.2" ry="2.2" fill="#c9a184" opacity="1"/>
+<ellipse cx="132" cy="111" rx="6.4" ry="8.6" fill="#8d8578" opacity="1" transform="rotate(26 132 111)"/>
+<ellipse cx="132" cy="113" rx="5.0" ry="7.2" fill="#c9a184" opacity="1" transform="rotate(26 132 113)"/>
+<polygon points="214.0,140.0 218.0,118.0 228.0,112.0 238.0,120.0 240.0,142.0" fill="#a8935e" opacity="1"/>
+<polygon points="225.6,115.0 237.6,121.0 239.6,147.0 223.6,147.0" fill="#8a7a52" opacity="0.85"/>
+<path d="M222.0 122.0 L218.0 114.0 L217.0 108.0" fill="none" stroke="#a8935e" stroke-width="5.2" stroke-linecap="round" opacity="1"/>
+<ellipse cx="217" cy="106" rx="3.2" ry="2.2" fill="#c9a184" opacity="1"/>
+<ellipse cx="226" cy="106" rx="6.4" ry="8.6" fill="#5d4632" opacity="1" transform="rotate(-20 226 106)"/>
+<ellipse cx="226" cy="108" rx="5.0" ry="7.2" fill="#c9a184" opacity="1" transform="rotate(-20 226 108)"/>
+<polygon points="38.0,147.0 40.0,120.0 52.0,108.0 66.0,112.0 72.0,128.0 70.0,147.0" fill="#5d7290" opacity="1"/>
+<polygon points="54.3,112.0 66.3,118.0 68.3,147.0 52.3,147.0" fill="#4d5c3e" opacity="0.85"/>
+<path d="M50.0 118.0 L42.0 134.0 L40.0 145.0" fill="none" stroke="#5d7290" stroke-width="5.2" stroke-linecap="round" opacity="1"/>
+<path d="M66.0 120.0 L72.0 136.0 L76.0 144.0" fill="none" stroke="#4d5c3e" stroke-width="5.2" stroke-linecap="round" opacity="1"/>
+<ellipse cx="40" cy="146" rx="3.2" ry="2.2" fill="#c9a184" opacity="1"/>
+<ellipse cx="77" cy="145" rx="3.2" ry="2.2" fill="#c9a184" opacity="1"/>
+<ellipse cx="61" cy="103" rx="6.4" ry="8.6" fill="#6e4a30" opacity="1" transform="rotate(24 61 103)"/>
+<ellipse cx="61" cy="105" rx="5.0" ry="7.2" fill="#c9a184" opacity="1" transform="rotate(24 61 105)"/>
+<polygon points="64.0,147.0 66.0,122.0 76.0,112.0 88.0,116.0 90.0,147.0" fill="#c08a7d" opacity="1"/>
+<polygon points="74.8,116.0 86.8,122.0 88.8,147.0 72.8,147.0" fill="#a97a6d" opacity="0.85"/>
+<path d="M84.0 122.0 L92.0 132.0 L96.0 140.0" fill="none" stroke="#c08a7d" stroke-width="5.2" stroke-linecap="round" opacity="1"/>
+<ellipse cx="97" cy="141" rx="3.2" ry="2.2" fill="#c9a184" opacity="1"/>
+<ellipse cx="77" cy="107" rx="6.4" ry="8.6" fill="#8a6a48" opacity="1" transform="rotate(14 77 107)"/>
+<ellipse cx="77" cy="109" rx="5.0" ry="7.2" fill="#c9a184" opacity="1" transform="rotate(14 77 109)"/>
+<polygon points="78.0,147.0 80.0,120.0 90.0,112.0 102.0,118.0 104.0,147.0" fill="#b08a4e" opacity="1"/>
+<polygon points="88.8,115.0 100.8,121.0 102.8,147.0 86.8,147.0" fill="#5d6b45" opacity="0.85"/>
+<path d="M86.0 122.0 L82.0 132.0 L84.0 124.0" fill="none" stroke="#b08a4e" stroke-width="5.2" stroke-linecap="round" opacity="1"/>
+<path d="M98.0 122.0 L102.0 132.0 L100.0 124.0" fill="none" stroke="#b08a4e" stroke-width="5.2" stroke-linecap="round" opacity="1"/>
+<ellipse cx="84" cy="122" rx="3.2" ry="2.2" fill="#c9a184" opacity="1"/>
+<ellipse cx="100" cy="122" rx="3.2" ry="2.2" fill="#c9a184" opacity="1"/>
+<ellipse cx="90" cy="106" rx="6.4" ry="8.6" fill="#9a8d7c" opacity="1" transform="rotate(-6 90 106)"/>
+<ellipse cx="90" cy="108" rx="5.0" ry="7.2" fill="#c9a184" opacity="1" transform="rotate(-6 90 108)"/>
+<polygon points="104.0,147.0 106.0,128.0 116.0,120.0 128.0,126.0 130.0,147.0" fill="#6d7d8c" opacity="1"/>
+<polygon points="114.8,125.0 126.8,131.0 128.8,147.0 112.8,147.0" fill="#7a6a4e" opacity="0.85"/>
+<path d="M112.0 132.0 L120.0 140.0 L128.0 143.0" fill="none" stroke="#6d7d8c" stroke-width="5.2" stroke-linecap="round" opacity="1"/>
+<ellipse cx="129" cy="144" rx="3.2" ry="2.2" fill="#c9a184" opacity="1"/>
+<ellipse cx="119" cy="116" rx="6.4" ry="8.6" fill="#4c3a2c" opacity="1" transform="rotate(20 119 116)"/>
+<ellipse cx="119" cy="118" rx="5.0" ry="7.2" fill="#c9a184" opacity="1" transform="rotate(20 119 118)"/>
+<polygon points="128.0,147.0 132.0,126.0 143.0,118.0 156.0,126.0 164.0,140.0 162.0,147.0" fill="#7d90a8" opacity="1"/>
+<polygon points="145.5,121.0 157.5,127.0 159.5,147.0 143.5,147.0" fill="#c49a8d" opacity="0.85"/>
+<path d="M148.0 130.0 L154.0 140.0 L158.0 145.0" fill="none" stroke="#c49a8d" stroke-width="5.2" stroke-linecap="round" opacity="1"/>
+<ellipse cx="159" cy="146" rx="3.2" ry="2.2" fill="#c9a184" opacity="1"/>
+<ellipse cx="143" cy="112" rx="6.4" ry="8.6" fill="#7a5a3e" opacity="1" transform="rotate(34 143 112)"/>
+<ellipse cx="143" cy="114" rx="5.0" ry="7.2" fill="#c9a184" opacity="1" transform="rotate(34 143 114)"/>
+<polygon points="220.0,147.0 224.0,124.0 234.0,117.0 248.0,124.0 252.0,147.0" fill="#b3a06a" opacity="1"/>
+<polygon points="233.6,122.0 245.6,128.0 247.6,147.0 231.6,147.0" fill="#9a8a5c" opacity="0.85"/>
+<path d="M228.0 128.0 L220.0 138.0 L216.0 144.0" fill="none" stroke="#b3a06a" stroke-width="5.2" stroke-linecap="round" opacity="1"/>
+<path d="M244.0 128.0 L250.0 138.0 L254.0 143.0" fill="none" stroke="#b3a06a" stroke-width="5.2" stroke-linecap="round" opacity="1"/>
+<ellipse cx="215" cy="145" rx="3.2" ry="2.2" fill="#c9a184" opacity="1"/>
+<ellipse cx="255" cy="144" rx="3.2" ry="2.2" fill="#c9a184" opacity="1"/>
+<ellipse cx="234" cy="113" rx="6.4" ry="8.6" fill="#6e5138" opacity="1" transform="rotate(-10 234 113)"/>
+<ellipse cx="234" cy="115" rx="5.0" ry="7.2" fill="#c9a184" opacity="1" transform="rotate(-10 234 115)"/>
+<polygon points="236.0,147.0 240.0,118.0 248.0,110.0 260.0,116.0 264.0,140.0 262.0,147.0" fill="#c08d6d" opacity="1"/>
+<polygon points="249.7,113.0 261.7,119.0 263.7,147.0 247.7,147.0" fill="#a8765a" opacity="0.85"/>
+<path d="M246.0 122.0 L242.0 130.0 L246.0 134.0" fill="none" stroke="#c08d6d" stroke-width="5.2" stroke-linecap="round" opacity="1"/>
+<path d="M256.0 122.0 L258.0 130.0 L252.0 134.0" fill="none" stroke="#c08d6d" stroke-width="5.2" stroke-linecap="round" opacity="1"/>
+<ellipse cx="247" cy="135" rx="3.2" ry="2.2" fill="#c9a184" opacity="1"/>
+<ellipse cx="251" cy="135" rx="3.2" ry="2.2" fill="#c9a184" opacity="1"/>
+<ellipse cx="247" cy="104" rx="6.4" ry="8.6" fill="#7a5a3c" opacity="1" transform="rotate(-24 247 104)"/>
+<ellipse cx="247" cy="106" rx="5.0" ry="7.2" fill="#c9a184" opacity="1" transform="rotate(-24 247 106)"/>
+<polygon points="166.0,147.0 172.0,124.0 182.0,114.0 198.0,114.0 208.0,124.0 214.0,147.0" fill="#b06a52" opacity="1"/>
+<polygon points="188.0,118.0 200.0,124.0 202.0,147.0 186.0,147.0" fill="#5d7290" opacity="0.85"/>
+<path d="M176.0 126.0 L168.0 138.0 L164.0 145.0" fill="none" stroke="#b06a52" stroke-width="5.2" stroke-linecap="round" opacity="1"/>
+<path d="M204.0 126.0 L212.0 138.0 L216.0 145.0" fill="none" stroke="#5d7290" stroke-width="5.2" stroke-linecap="round" opacity="1"/>
+<ellipse cx="163" cy="146" rx="3.2" ry="2.2" fill="#c9a184" opacity="1"/>
+<ellipse cx="217" cy="146" rx="3.2" ry="2.2" fill="#c9a184" opacity="1"/>
+<ellipse cx="190" cy="109" rx="6.4" ry="8.6" fill="#6e4c34" opacity="1" transform="rotate(2 190 109)"/>
+<ellipse cx="190" cy="111" rx="5.0" ry="7.2" fill="#c9a184" opacity="1" transform="rotate(2 190 111)"/>
+<polygon points="280.0,147.0 284.0,120.0 296.0,112.0 310.0,118.0 314.0,147.0" fill="#6d87a3" opacity="1"/>
+<polygon points="294.8,116.0 306.8,122.0 308.8,147.0 292.8,147.0" fill="#5d7290" opacity="0.85"/>
+<path d="M288.0 124.0 L272.0 132.0 L256.0 138.0" fill="none" stroke="#6d87a3" stroke-width="5.2" stroke-linecap="round" opacity="1"/>
+<path d="M306.0 126.0 L300.0 136.0 L294.0 140.0" fill="none" stroke="#6d87a3" stroke-width="5.2" stroke-linecap="round" opacity="1"/>
+<ellipse cx="254" cy="139" rx="3.2" ry="2.2" fill="#c9a184" opacity="1"/>
+<ellipse cx="293" cy="141" rx="3.2" ry="2.2" fill="#c9a184" opacity="1"/>
+<ellipse cx="298" cy="107" rx="6.4" ry="8.6" fill="#8a5f3d" opacity="1" transform="rotate(-22 298 107)"/>
+<ellipse cx="298" cy="109" rx="5.0" ry="7.2" fill="#c9a184" opacity="1" transform="rotate(-22 298 109)"/>
+<polygon points="306.0,147.0 308.0,122.0 319.0,114.0 332.0,120.0 334.0,147.0" fill="#b08d4e" opacity="1"/>
+<polygon points="317.8,118.0 329.8,124.0 331.8,147.0 315.8,147.0" fill="#9a7a44" opacity="0.85"/>
+<path d="M316.0 128.0 L312.0 136.0 L316.0 140.0" fill="none" stroke="#b08d4e" stroke-width="5.2" stroke-linecap="round" opacity="1"/>
+<ellipse cx="317" cy="141" rx="3.2" ry="2.2" fill="#c9a184" opacity="1"/>
+<ellipse cx="320" cy="109" rx="6.4" ry="8.6" fill="#8d8578" opacity="1" transform="rotate(-14 320 109)"/>
+<ellipse cx="320" cy="111" rx="5.0" ry="7.2" fill="#c9a184" opacity="1" transform="rotate(-14 320 111)"/>
+<polygon points="326.0,147.0 328.0,120.0 339.0,113.0 352.0,120.0 356.0,147.0" fill="#c4b49c" opacity="1"/>
+<polygon points="338.2,119.0 350.2,125.0 352.2,147.0 336.2,147.0" fill="#a88d74" opacity="0.85"/>
+<path d="M334.0 128.0 L326.0 136.0 L320.0 140.0" fill="none" stroke="#c4b49c" stroke-width="5.2" stroke-linecap="round" opacity="1"/>
+<path d="M346.0 128.0 L342.0 138.0 L336.0 141.0" fill="none" stroke="#c4b49c" stroke-width="5.2" stroke-linecap="round" opacity="1"/>
+<ellipse cx="319" cy="141" rx="3.2" ry="2.2" fill="#c9a184" opacity="1"/>
+<ellipse cx="335" cy="142" rx="3.2" ry="2.2" fill="#c9a184" opacity="1"/>
+<ellipse cx="340" cy="110" rx="6.4" ry="8.6" fill="#9a8d7c" opacity="1" transform="rotate(-12 340 110)"/>
+<ellipse cx="340" cy="112" rx="5.0" ry="7.2" fill="#c9a184" opacity="1" transform="rotate(-12 340 112)"/>
+<polygon points="33.0,147.0 349.0,147.0 349.0,171.0 33.0,171.0" fill="#cfc8bd" opacity="1"/>
+<polygon points="33.0,147.0 349.0,147.0 349.0,152.0 33.0,152.0" fill="#ddd6ca" opacity="1"/>
+</svg>
